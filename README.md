@@ -20,7 +20,7 @@
 [![Modules](https://img.shields.io/badge/Modules-22-brightgreen.svg)](#)
 [![Tools](https://img.shields.io/badge/Tools-40%2B-blue.svg)](#)
 
-*The ultimate all-in-one web penetration testing framework for professional pentesters*
+*A modular web security assessment framework for authorized testing, research, and education*
 
 [GitHub](https://github.com/faizzyhon) • [Instagram](https://instagram.com/faizzyhon) • [Website](https://faizzyhon.online)
 
