@@ -1106,7 +1106,7 @@ If Cyberburg helped you find vulnerabilities, win a CTF, or deliver a better pen
 
 ---
 
-Made with passion by **Faiz Zyhon**
+Made by **Muhammad Faizan** (faizzyhon)
 
 [github.com/faizzyhon](https://github.com/faizzyhon) • [instagram.com/faizzyhon](https://instagram.com/faizzyhon) • [faizzyhon.online](https://faizzyhon.online)
 
